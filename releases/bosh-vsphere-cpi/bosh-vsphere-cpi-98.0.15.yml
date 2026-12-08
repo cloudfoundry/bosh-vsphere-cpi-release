@@ -1,0 +1,52 @@
+name: bosh-vsphere-cpi
+version: 98.0.15
+commit_hash: "24553112"
+uncommitted_changes: false
+jobs:
+- name: vsphere_cpi
+  version: efb82cc55e6d64e9bcedbe6c300957df9afe22b6d3b478fc19caf4fc4047f171
+  fingerprint: efb82cc55e6d64e9bcedbe6c300957df9afe22b6d3b478fc19caf4fc4047f171
+  sha1: sha256:938bf2d6a33828917fc75a9140faaf8892677f8cf10714e845a9d0d2689dbd55
+  packages:
+  - iso9660wrap
+  - ruby-3.3
+  - vsphere_cpi
+packages:
+- name: golang-1-darwin
+  version: eb321857c2194ee3b57d0c2fd27472eca87e02770d757e704d1b5a093cdcf835
+  fingerprint: eb321857c2194ee3b57d0c2fd27472eca87e02770d757e704d1b5a093cdcf835
+  sha1: sha256:dfd81a1136cf2dfa59c31b22926bfcceb595b50a5d7b326a4c76af23e0b121c7
+  dependencies: []
+- name: golang-1-linux
+  version: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  fingerprint: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  sha1: sha256:ea489c35e1657d92b45f3f2419e192afab05b7ee0fbbef9a02bd569350fa9f82
+  dependencies: []
+- name: iso9660wrap
+  version: 7aeec8fb7e399d8f1fa866ebe641023b4f493faffb57bc1b2a7e4c9062795b35
+  fingerprint: 7aeec8fb7e399d8f1fa866ebe641023b4f493faffb57bc1b2a7e4c9062795b35
+  sha1: sha256:985c520a246aad57bca5ff2023859672ad50e9d49ab4d7e69e24bed334e2a315
+  dependencies:
+  - golang-1-linux
+  - golang-1-darwin
+- name: ruby-3.3
+  version: 75f8571a70b1c4a68e073dda3516a788a6d75ee393787acfeccdc59212aa431c
+  fingerprint: 75f8571a70b1c4a68e073dda3516a788a6d75ee393787acfeccdc59212aa431c
+  sha1: sha256:253afb15103c389fea9acff13e885f0c78ef06d9a06177def1722bab1a457577
+  dependencies:
+  - rust-1-linux
+- name: rust-1-linux
+  version: e1caf0c2f2f9b20bbb15b45a9966e8c4cbee12a2725bfc76fc651e97f2c6b445
+  fingerprint: e1caf0c2f2f9b20bbb15b45a9966e8c4cbee12a2725bfc76fc651e97f2c6b445
+  sha1: sha256:90ae8c7d02c7da71aba7d5a3e68248a2bb74ac7cb4456926482f7e642a052c6f
+  dependencies: []
+- name: vsphere_cpi
+  version: 3269c02fe421b8214b9f22eb26d34426ad75cbb985c1146105b179d071dbd071
+  fingerprint: 3269c02fe421b8214b9f22eb26d34426ad75cbb985c1146105b179d071dbd071
+  sha1: sha256:6717c40fe3c37efe56caf290f8a9afc76b3f4abd970535b655963db7c12e6c4c
+  dependencies:
+  - ruby-3.3
+license:
+  version: 6904efc3d7f9a0daee5862166c3e7a4481a96c351e1615ccbcc79ff4b7e8826e
+  fingerprint: 6904efc3d7f9a0daee5862166c3e7a4481a96c351e1615ccbcc79ff4b7e8826e
+  sha1: sha256:ca21075d0ebb278829dc840fbd2ef013059ff68a0835427a42760554319d1e5a
